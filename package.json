@@ -1,0 +1,1 @@
+{"name":"personagem-threejs","version":"1.0.0","private":true,"description":"Demonstração de personagem procedural animada em Three.js","scripts":{"start":"python3 -m http.server 8000"}}

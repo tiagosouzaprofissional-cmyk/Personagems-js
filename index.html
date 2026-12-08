@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#171925" />
+  <title>Personagem animado — Three.js</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}
+  </script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>Motion Lab</strong><small>PERSONAGEM 3D · THREE.JS</small></div></div>
+      <div class="topbar-note"><span class="live-dot"></span> DEMO INTERATIVA</div>
+    </header>
+    <section class="stage-wrap">
+      <div class="stage-copy">
+        <span class="eyebrow">ANIMAÇÕES EM TEMPO REAL</span>
+        <h1>Anime.<br><em>Experimente.</em></h1>
+        <p>Escolha um movimento e veja a personagem ganhar vida.</p>
+      </div>
+      <div id="stage" aria-label="Cena 3D interativa"></div>
+      <div class="stage-bottom"><span>ARRASTE PARA GIRAR</span><span class="view-chip">◉ &nbsp; VISTA 3D</span></div>
+      <div id="load-error" class="load-error" hidden>Não foi possível carregar o Three.js. Verifique sua conexão e abra a página por um servidor local.</div>
+    </section>
+    <section class="control-panel">
+      <div class="panel-heading"><div><span class="eyebrow">PAINEL DE MOVIMENTOS</span><h2>O que ela vai fazer?</h2></div><div class="state"><span class="state-dot"></span><span id="state-label">Parada</span></div></div>
+      <div class="controls-grid" role="group" aria-label="Animações">
+        <button class="motion-button active" data-mode="idle"><span class="button-icon">◌</span><span><b>Parada</b><small>Respiração suave</small></span><kbd>1</kbd></button>
+        <button class="motion-button" data-mode="walk"><span class="button-icon">↗</span><span><b>Andar</b><small>Passo tranquilo</small></span><kbd>2</kbd></button>
+        <button class="motion-button" data-mode="fast"><span class="button-icon">≫</span><span><b>Andar rápido</b><small>Passo acelerado</small></span><kbd>3</kbd></button>
+        <button class="motion-button" data-mode="run"><span class="button-icon">»</span><span><b>Correr</b><small>Corrida contínua</small></span><kbd>4</kbd></button>
+        <button class="motion-button boost-button" data-mode="boost"><span class="button-icon">⚡</span><span><b>Acelerar</b><small>Arrancada progressiva</small></span><kbd>5</kbd></button>
+        <button class="motion-button slap-button" data-mode="slap"><span class="button-icon">✋</span><span><b>Dar um tapa</b><small>Gesto cômico, sem contato</small></span><kbd>6</kbd></button>
+      </div>
+      <div class="panel-footer"><span>ATALHOS: <b>1–6</b> MOVIMENTOS <i>·</i> <b>ESPAÇO</b> PARAR</span><span>RODA DO MOUSE PARA APROXIMAR</span></div>
+    </section>
+    <footer class="footer"><span>PERSONAGEM ORIGINAL ESTILIZADA · MODELO PROCEDURAL</span><span>THREE.JS</span></footer>
+  </main>
+</body>
+</html>
